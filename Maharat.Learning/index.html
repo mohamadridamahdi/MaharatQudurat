@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maharat.Learning | Maharat.Learning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel = "stylesheet" href = "style.css"/>
+    
+</head>
+<body>
+
+    <!--  Header  -->
+    <header class="header" id="header">
+        <div class="container">
+            <!-- Brand -->
+            <a href="#" class="brand">
+                <img src="images/Maharat.logo.jpg" alt="Maharat.Learning Logo" class="brand-icon">
+                <div class="brand-text">
+                    <span class="brand-name">
+                        Maharat<span class="dot">.</span>Learning</span>
+                </div>
+            </a>
+
+            <!-- Language Toggle -->
+            <div class="lang-toggle">
+                <button class="lang-btn active" data-lang="ar" id="langAr">
+                    <i class="fas fa-language"></i> ع
+                </button>
+                <button class="lang-btn" data-lang="en" id="langEn">
+                    <i class="fas fa-language"></i> EN
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span data-ar="اكتشف مسار تعلمك" data-en="Discover Your Learning Path">اكتشف مسار تعلمك</span>
+            </div>
+
+            <h1>
+                <span data-ar="ارتقِ بمهاراتك مع" data-en="Elevate Your Skills with">ارتقِ بمهاراتك مع</span><br />
+                <span class="highlight" data-ar="Maharat.Learning" data-en="Maharat.Learning">Maharat.Learning</span>
+            </h1>
+
+            <p data-ar="برامج تدريبية مصممة بخبرة لمساعدتك على تحقيق أهدافك التعليمية والمهنية بثقة."
+            data-en="Expertly designed training programs to help you achieve your educational and professional goals with confidence.">
+            برامج تدريبية مصممة بخبرة لمساعدتك على تحقيق أهدافك التعليمية والمهنية بثقة.
+        </p>
+
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <i class="fas fa-users"></i>
+                <span data-ar="+١٢٠ متدرب" data-en="120+ Trainees">+١٢٠ متدرب</span>
+            </div>
+            <div class="hero-stat">
+                <i class="fas fa-clock"></i>
+                <span data-ar="خبرة ٥ سنوات" data-en="5 Years Experience">خبرة ٥ سنوات</span>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!--  Planes  -->
+<section class="plans" id="plans">
+    <div class="container">
+        <div class="section-header">
+            <span class="subtitle" data-ar="اختر خطتك" data-en="Choose Your Plan">اختر خطتك</span>
+            <h2 data-ar="خطط تدريبية تناسب احتياجاتك" data-en="Training Plans Tailored for You">خطط تدريبية تناسب احتياجاتك</h2>
+            <p data-ar="اختر المسار المناسب لك وابدأ رحلتك نحو التميز مع أفضل المدربين"
+            data-en="Choose the right path for you and start your journey to excellence with the best trainers.">
+            اختر المسار المناسب لك وابدأ رحلتك نحو التميز مع أفضل المدربين
+        </p>
+    </div>
+
+    <div class="plans-grid">
+
+        <!-- Plan 1: Regular -->
+        <div class="plan-card" id="planRegular">
+            <div class="plan-icon">
+                <i class="fas fa-book-open"></i>
+            </div>
+            <h3 class="plan-title" data-ar="الدورة العادية" data-en="Regular Course">الدورة العادية</h3>
+            <span class="plan-title-en" data-ar="دورة أساسية" data-en="Standard Course">دورة أساسية</span>
+
+            <div class="plan-duration">
+                <i class="far fa-clock"></i>
+                <span data-ar="١٥ ساعة" data-en="15 Hours">١٥ ساعة</span>
+            </div>
+
+            <div class="plan-price">
+                <span class="currency">د.ك</span> 160
+            </div>
+            <div class="plan-price-label" data-ar="السعر الإجمالي" data-en="Total Price">السعر الإجمالي</div>
+
+            <ul class="plan-features">
+                <li><i class="fas fa-check-circle"></i> <span data-ar="تدريب مباشر مع مدرب" data-en="Live training with instructor">تدريب مباشر مع مدرب</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-ar="مادة تدريبية شاملة" data-en="Comprehensive training material">مادة تدريبية شاملة</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-ar="شهادة إتمام معتمدة" data-en="Certified completion certificate">شهادة إتمام معتمدة</span></li>
+                <li><i class="fas fa-times-circle" style="color:#d1d5db;"></i> <span data-ar="متابعة فردية" data-en="Individual follow-up" style="color:#9ca3af;">متابعة فردية</span></li>
+            </ul>
+
+            <button class="btn-select" data-plan="regular" data-price="160">
+                <i class="fab fa-whatsapp"></i>
+                <span data-ar="اختر هذه الدورة" data-en="Select This Course">اختر هذه الدورة</span>
+            </button>
+        </div>
+
+        <!-- Plan 2: Premium -->
+        <div class="plan-card popular" id="planPremium">
+            <span class="plan-badge" data-ar="الأكثر طلباً" data-en="Most Popular">الأكثر طلباً</span>
+            <div class="plan-icon" style="background:linear-gradient(135deg, rgba(201,168,76,0.2), rgba(201,168,76,0.1));">
+                <i class="fas fa-crown" style="color:var(--secondary-dark);"></i>
+            </div>
+            <h3 class="plan-title" data-ar="الدورة مع تأسيس ومتابعة" data-en="Course with Foundation &amp; Follow-up">الدورة مع تأسيس ومتابعة</h3>
+            <span class="plan-title-en" data-ar="دورة شاملة" data-en="Comprehensive Course">دورة شاملة</span>
+
+            <div class="plan-duration">
+                <i class="far fa-clock"></i>
+                <span data-ar="٢٠ ساعة" data-en="20 Hours">٢٠ ساعة</span>
+            </div>
+
+            <div class="plan-price">
+                <span class="currency">د.ك</span> 230
+            </div>
+            <div class="plan-price-label" data-ar="السعر الإجمالي" data-en="Total Price">السعر الإجمالي</div>
+
+            <ul class="plan-features">
+                <li><i class="fas fa-check-circle"></i> <span data-ar="تدريب مباشر مع مدرب" data-en="Live training with instructor">تدريب مباشر مع مدرب</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-ar="مادة تدريبية شاملة" data-en="Comprehensive training material">مادة تدريبية شاملة</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-ar="شهادة إتمام معتمدة" data-en="Certified completion certificate">شهادة إتمام معتمدة</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-ar="تأسيس متين + متابعة فردية" data-en="Solid foundation + individual follow-up">تأسيس متين + متابعة فردية</span></li>
+            </ul>
+
+            <button class="btn-select popular-btn" data-plan="premium" data-price="230">
+                <i class="fab fa-whatsapp"></i>
+                <span data-ar="اختر هذه الدورة" data-en="Select This Course">اختر هذه الدورة</span>
+            </button>
+        </div>
+    </div>
+</div>
+</section>
+
+<!--  Footer  -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-brand">
+            <img src="images/Maharat.logo.jpg" alt="Maharat.Learning Logo" class="brand-icon">
+            <span class="brand-name">
+                Maharat<span class="dot">.</span>Learning
+            </span>
+        </div>
+        <p data-ar="نقدم برامج تدريبية عالية الجودة لتمكين الأفراد من تحقيق النجاح."
+        data-en="We deliver high-quality training programs to empower individuals to achieve success.">
+        نقدم برامج تدريبية عالية الجودة لتمكين الأفراد والمؤسسات من تحقيق النجاح.
+    </p>
+    <div class="footer-divider"></div>
+    <div class="footer-social">
+        <a href="#" aria-label="Twitter"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com/maharat.learning" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/96560904010" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p style="font-size:13px; opacity:0.6; margin-top:4px;">
+        &copy; 2026 Maharat.Learning &bull;
+        <span data-ar="جميع الحقوق محفوظة" data-en="All rights reserved">جميع الحقوق محفوظة</span>
+    </p>
+</div>
+</footer>
+
+
+<a href="https://wa.me/96560904010" id="whatsappFloat" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- the box html -->
+
+
+<div class="modal-overlay" id="registrationModal">
+    <div class="form-box">
+
+        <!-- Close button -->
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <!-- Header -->
+        <div class="form-header">
+            <div class="form-title">
+                <i class="fas fa-user-graduate"></i>
+                <span data-ar="تسجيل الدورة" data-en="Course Registration">تسجيل الدورة</span>
+            </div>
+            <!-- Language Toggle (mini) -->
+            <div class="lang-toggle-sm">
+                <button class="lang-btn-sm active" data-lang="ar" id="langArSm">
+                    <i class="fas fa-language"></i> ع
+                </button>
+                <button class="lang-btn-sm" data-lang="en" id="langEnSm">
+                    <i class="fas fa-language"></i> EN
+                </button>
+            </div>
+        </div>
+
+        <!-- Plan Summary (shows selected plan) -->
+        <div class="plan-summary" id="planSummary">
+            <span class="plan-name" id="selectedPlanName" data-ar="الدورة العادية" data-en="Regular Course">الدورة العادية</span>
+            <span class="plan-price" id="selectedPlanPrice">160 د.ك</span>
+        </div>
+
+        <!-- Form -->
+        <form id="registrationFormEl" onsubmit="return false;">
+
+            <!-- 1. Full Name -->
+            <div class="form-group">
+                <label>
+                    <i class="fas fa-user"></i>
+                    <span data-ar="الاسم الثلاثي" data-en="Full Name">الاسم الثلاثي</span>
+                </label>
+                <input type="text" id="regFullName"
+                data-ar-placeholder="أدخل الاسم الثلاثي"
+                data-en-placeholder="Enter full name"
+                placeholder="أدخل الاسم الثلاثي"
+                required />
+            </div>
+
+            <!-- 2. Civil ID -->
+            <div class="form-group">
+                <label>
+                    <i class="fas fa-id-card"></i>
+                    <span data-ar="الرقم المدني" data-en="Civil ID">الرقم المدني</span>
+                </label>
+                <input type="text" id="regCivilId"
+                data-ar-placeholder="أدخل الرقم المدني"
+                data-en-placeholder="Enter Civil ID"
+                placeholder="أدخل الرقم المدني"
+                required />
+            </div>
+
+            <!-- 3. Parent's Phone -->
+            <div class="form-group">
+                <label>
+                    <i class="fas fa-phone-alt"></i>
+                    <span data-ar="رقم هاتف الأهل" data-en="Parent's Phone">رقم هاتف الأهل</span>
+                </label>
+                <input type="tel" id="regParentPhone"
+                data-ar-placeholder="أدخل رقم هاتف الأهل"
+                data-en-placeholder="Enter parent's phone"
+                placeholder="أدخل رقم هاتف الأهل"
+                required />
+            </div>
+
+            <!-- 4. School -->
+            <div class="form-group">
+                <label>
+                    <i class="fas fa-school"></i>
+                    <span data-ar="المدرسة" data-en="School">المدرسة</span>
+                </label>
+                <input type="text" id="regSchool"
+                data-ar-placeholder="أدخل اسم المدرسة"
+                data-en-placeholder="Enter school name"
+                placeholder="أدخل اسم المدرسة" 
+                required />
+            </div>
+
+            <!-- 5. Grade -->
+            <div class="form-group">
+                <label>
+                    <i class="fas fa-layer-group"></i>
+                    <span data-ar="الصف" data-en="Grade">الصف</span>
+                </label>
+                <select id="regGrade" required >
+                    <option value="" data-ar="اختر الصف" data-en="Select grade">اختر الصف</option>
+                    <option value="11" data-ar="الصف الحادي عشر" data-en="Grade 11">الصف الحادي عشر</option>
+                    <option value="12" data-ar="الصف الثاني عشر" data-en="Grade 12">الصف الثاني عشر</option>
+                </select>
+            </div>
+
+            <!-- 6. Language (preferred) -->
+            <div class="form-group">
+                <label>
+                    <i class="fas fa-globe"></i>
+                    <span data-ar="اللغة" data-en="Language">اللغة</span>
+                </label>
+                <select id="regLang" required >
+                    <option value="ar" data-ar="العربية" data-en="Arabic">العربية</option>
+                    <option value="en" data-ar="الإنجليزية" data-en="English">الإنجليزية</option>
+                </select>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="btn-submit whatsapp-btn" id="regSubmitBtn">
+                <i class="fab fa-whatsapp"></i>
+                <span data-ar="إرسال عبر واتساب" data-en="Send via WhatsApp">إرسال عبر واتساب</span>
+            </button>
+        </form>
+
+        
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
